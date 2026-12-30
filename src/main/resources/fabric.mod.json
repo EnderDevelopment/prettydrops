@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "prettydrops",
+  "version": "1.0.0",
+  "name": "Pretty Drops",
+  "description": "Enhances item drops with realistic physics: bouncing, rolling, air drag, water buoyancy and ground friction.",
+  "authors": [
+    "EnderDevelopment"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.prettydrops.PrettyDropsMod"
+    ]
+  },
+  "mixins": [
+    "prettydrops.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
